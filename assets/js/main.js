@@ -20,15 +20,14 @@ if (cur && cur2) {
 // ── Language switcher ─────────────────────────────────────────────────────────
 function setLang(lang) {
   document.body.className = 'lang-' + lang;
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-ph-en]').forEach(el => { el.placeholder = el.getAttribute('data-ph-' + lang); });
+  showCatDesc();
   document.querySelectorAll('.lb').forEach(b => b.classList.remove('on'));
   const btn = document.querySelector(`.lb[onclick="setLang('${lang}')"]`);
   if (btn) btn.classList.add('on');
   localStorage.setItem('lang', lang);
 }
-
-// Restore saved language
-const savedLang = localStorage.getItem('lang');
-if (savedLang) setLang(savedLang);
 
 // ── Scroll reveal ─────────────────────────────────────────────────────────────
 const revealObserver = new IntersectionObserver((entries) => {
@@ -44,12 +43,23 @@ document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
 // ── Gallery filter ────────────────────────────────────────────────────────────
 const catDescriptions = {
-  'mental-health': 'Persönliche Auseinandersetzung mit Mental Health — zwischen Verarbeitung, Akzeptanz und der leisen Hoffnung.',
-  'women':         'Was bedeutet es, eine Frau zu sein? Diese Serie erkundet Weiblichkeit in all ihren Facetten — lieblich, stark, sinnlich, magisch.',
-  'fanart':        'Eine Hommage an die Welten, Charaktere und Geschichten, die mich als Künstlerin geformt haben.',
-  'sketches':      'Rohe Ideen, festgehalten bevor sie verschwinden. Für mich genauso vollständig wie jedes andere Werk.',
-  'other':         ''
+  'comics':        ['Kleine Geschichten über große Gefühle.', 'Small stories about big feelings.'],
+  'mental-health': ['Persönliche Auseinandersetzung mit Mental Health — zwischen Verarbeitung, Akzeptanz und der leisen Hoffnung.', 'A personal look at mental health — between processing, acceptance and quiet hope.'],
+  'women':         ['Was bedeutet es, eine Frau zu sein? Diese Serie erkundet Weiblichkeit in all ihren Facetten — lieblich, stark, sinnlich, magisch.', 'What does it mean to be a woman? This series explores femininity in all its facets — lovely, strong, sensual, magical.'],
+  'fanart':        ['Eine Hommage an die Welten, Charaktere und Geschichten, die mich als Künstlerin geformt haben.', 'A tribute to the worlds, characters and stories that shaped me as an artist.'],
+  'sketches':      ['Rohe Ideen, festgehalten bevor sie verschwinden. Für mich genauso vollständig wie jedes andere Werk.', 'Raw ideas, captured before they disappear. To me, as complete as any other work.'],
+  'foodie':        ['Essen mit Persönlichkeit und schlechten Wortwitzen.', 'Food with personality and bad puns.']
 };
+
+function showCatDesc() {
+  const desc = catDescriptions[document.querySelector('.fBtn.active')?.dataset.filter];
+  const el   = document.getElementById('cat-desc-text');
+  if (el) el.textContent = desc ? desc[document.body.classList.contains('lang-en') ? 1 : 0] : '';
+}
+
+// Restore saved language
+const savedLang = localStorage.getItem('lang');
+if (savedLang) setLang(savedLang);
 
 document.querySelectorAll('.fBtn').forEach(btn => {
   btn.addEventListener('click', () => {
@@ -58,7 +68,6 @@ document.querySelectorAll('.fBtn').forEach(btn => {
 
     const filter  = btn.dataset.filter;
     const items   = document.querySelectorAll('.m-item');
-    const descEl  = document.getElementById('cat-desc-text');
 
     items.forEach(item => {
       // Comics only show in their own category
@@ -66,9 +75,7 @@ document.querySelectorAll('.fBtn').forEach(btn => {
       item.classList.toggle('hide', !show);
     });
 
-    if (descEl) {
-      descEl.textContent = filter === 'all' ? '' : (catDescriptions[filter] || '');
-    }
+    showCatDesc();
   });
 });
 
@@ -80,6 +87,14 @@ const lbSeries= document.getElementById('lb-series');
 const lbClose = document.getElementById('lb-close');
 const lbPrev  = document.getElementById('lb-prev');
 const lbNext  = document.getElementById('lb-next');
+
+// Every artwork has its own link, e.g. anniya.de/#art-brelax
+function artLink(item) {
+  return '#art-' + item.dataset.titleEn.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+function setArtLink(item) {
+  history.replaceState(null, '', item ? artLink(item) : location.pathname + location.search);
+}
 
 let currentItems = [];
 let currentIndex = 0;
@@ -105,13 +120,15 @@ function showLightboxItem() {
   const title  = item.dataset[`titleDe`] || item.dataset['titleEn'] || '';
   const series = item.dataset[`seriesDe`] || item.dataset['seriesEn'] || '';
   lb.classList.toggle('blurred', isBlurred(item));
-  lbImg.src        = img.src;
+  lbImg.src        = img.dataset.full || img.src; // gallery shows small previews
   lbImg.alt        = img.alt;
   lbTitle.textContent  = lang === 'en' ? (item.dataset['titleEn'] || title) : title;
   lbSeries.textContent = lang === 'en' ? (item.dataset['seriesEn'] || series) : series;
+  setArtLink(item);
 }
 
 function closeLightbox() {
+  setArtLink();
   lb.classList.remove('open');
   document.body.style.overflow = '';
 }
@@ -167,6 +184,7 @@ function openComic(item) {
     img.src = src;
     return img;
   }));
+  setArtLink(item);
   cr.classList.add('open');
   document.body.style.overflow = 'hidden';
   crPages.scrollLeft = 0;
@@ -176,6 +194,7 @@ function openComic(item) {
 }
 
 function closeComic() {
+  setArtLink();
   cr.classList.remove('open');
   document.body.style.overflow = '';
 }
@@ -203,9 +222,25 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); turnPage(e.key === 'ArrowRight' ? 1 : -1); }
 });
 
+// Open the artwork from a shared link
+function openFromLink() {
+  if (!location.hash.startsWith('#art-')) return;
+  const item = Array.from(document.querySelectorAll('.m-item')).find(i => artLink(i) === location.hash);
+  if (!item) return;
+  if (item.dataset.pages && !isBlurred(item)) openComic(item);
+  else if (item.dataset.pages) document.querySelector('.fBtn[data-filter="comics"]')?.click();
+  else {
+    if (item.classList.contains('hide')) document.querySelector('.fBtn[data-filter="all"]').click();
+    openLightbox(Array.from(document.querySelectorAll('.m-item:not(.hide)')).indexOf(item));
+  }
+}
+openFromLink();
+window.addEventListener('hashchange', openFromLink);
+
 // ── Contact form ──────────────────────────────────────────────────────────────
 function handleFormSubmit(e) {
   e.preventDefault();
+  const en      = document.body.classList.contains('lang-en');
   const form    = document.getElementById('cForm');
   const success = document.getElementById('cSuccess');
   const data    = new FormData(form);
@@ -219,10 +254,10 @@ function handleFormSubmit(e) {
       form.style.display    = 'none';
       success.style.display = 'block';
     } else {
-      alert('Etwas ist schiefgelaufen. Bitte versuche es erneut.');
+      alert(en ? 'Something went wrong. Please try again.' : 'Etwas ist schiefgelaufen. Bitte versuche es erneut.');
     }
   }).catch(() => {
-    alert('Netzwerkfehler. Bitte versuche es erneut.');
+    alert(en ? 'Network error. Please try again.' : 'Netzwerkfehler. Bitte versuche es erneut.');
   });
 }
 

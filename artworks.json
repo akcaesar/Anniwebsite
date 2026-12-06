@@ -6,7 +6,10 @@
     "category": "mental-health",
     "file": "images/artwork/mental-health/Growth.jpeg",
     "year": 2024,
-    "sensitive": true
+    "sensitive": true,
+    "thumb": "images/thumbs/mental-health/Growth.webp",
+    "w": 900,
+    "h": 952
   },
   {
     "id": "1001",
@@ -14,15 +17,21 @@
     "title_en": "Freedom & Independence",
     "category": "mental-health",
     "file": "images/artwork/mental-health/Freedom_Independence.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/mental-health/Freedom_Independence.webp",
+    "w": 900,
+    "h": 1187
   },
   {
     "id": "1002",
-    "title_de": "Unbenanntes Projekt",
-    "title_en": "Untitled Project",
+    "title_de": "Ohne Titel",
+    "title_en": "Untitled",
     "category": "mental-health",
     "file": "images/artwork/mental-health/Unbenanntes_Projekt.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/mental-health/Unbenanntes_Projekt.webp",
+    "w": 900,
+    "h": 628
   },
   {
     "id": "1003",
@@ -31,7 +40,10 @@
     "category": "mental-health",
     "file": "images/artwork/mental-health/Innerer_Kritiker.jpg",
     "year": 2024,
-    "sensitive": true
+    "sensitive": true,
+    "thumb": "images/thumbs/mental-health/Innerer_Kritiker.webp",
+    "w": 900,
+    "h": 1165
   },
   {
     "id": "1004",
@@ -39,7 +51,10 @@
     "title_en": "Inner Child",
     "category": "mental-health",
     "file": "images/artwork/mental-health/Inneres_Kind.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/mental-health/Inneres_Kind.webp",
+    "w": 900,
+    "h": 1288
   },
   {
     "id": "1005",
@@ -47,7 +62,10 @@
     "title_en": "Highway",
     "category": "mental-health",
     "file": "images/artwork/mental-health/Highway.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/mental-health/Highway.webp",
+    "w": 900,
+    "h": 1029
   },
   {
     "id": "1006",
@@ -55,7 +73,10 @@
     "title_en": "Suffocate Me",
     "category": "mental-health",
     "file": "images/artwork/mental-health/Suffocate_Me.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/mental-health/Suffocate_Me.webp",
+    "w": 900,
+    "h": 1094
   },
   {
     "id": "1007",
@@ -63,7 +84,10 @@
     "title_en": "Woman",
     "category": "women",
     "file": "images/artwork/feminity/Woman.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/feminity/Woman.webp",
+    "w": 900,
+    "h": 692
   },
   {
     "id": "1008",
@@ -72,7 +96,10 @@
     "category": "women",
     "file": "images/artwork/feminity/Flowergirl.jpeg",
     "year": 2024,
-    "sensitive": true
+    "sensitive": true,
+    "thumb": "images/thumbs/feminity/Flowergirl.webp",
+    "w": 892,
+    "h": 1278
   },
   {
     "id": "1009",
@@ -80,7 +107,10 @@
     "title_en": "Greek Woman",
     "category": "women",
     "file": "images/artwork/feminity/Greek_woman_.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/feminity/Greek_woman_.webp",
+    "w": 900,
+    "h": 1274
   },
   {
     "id": "1010",
@@ -88,7 +118,10 @@
     "title_en": "Talking on the Phone",
     "category": "women",
     "file": "images/artwork/feminity/Talking_on_the_phone_.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/feminity/Talking_on_the_phone_.webp",
+    "w": 900,
+    "h": 1274
   },
   {
     "id": "1011",
@@ -96,7 +129,10 @@
     "title_en": "The Widow",
     "category": "women",
     "file": "images/artwork/feminity/The_Widow.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/feminity/The_Widow.webp",
+    "w": 900,
+    "h": 1274
   },
   {
     "id": "1012",
@@ -104,7 +140,10 @@
     "title_en": "Stripes × A Lady",
     "category": "women",
     "file": "images/artwork/feminity/Stripes_X_A_Lady.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/feminity/Stripes_X_A_Lady.webp",
+    "w": 900,
+    "h": 1165
   },
   {
     "id": "1013",
@@ -112,7 +151,10 @@
     "title_en": "Woman in the Shadows",
     "category": "women",
     "file": "images/artwork/feminity/Woman_in_the_shadows.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/feminity/Woman_in_the_shadows.webp",
+    "w": 900,
+    "h": 1274
   },
   {
     "id": "1014",
@@ -120,7 +162,10 @@
     "title_en": "Woman with the Hat",
     "category": "women",
     "file": "images/artwork/feminity/Woman_with_the_hat.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/feminity/Woman_with_the_hat.webp",
+    "w": 900,
+    "h": 1274
   },
   {
     "id": "1015",
@@ -129,7 +174,10 @@
     "category": "women",
     "file": "images/artwork/feminity/Life_Tree.jpg",
     "year": 2024,
-    "sensitive": true
+    "sensitive": true,
+    "thumb": "images/thumbs/feminity/Life_Tree.webp",
+    "w": 900,
+    "h": 1288
   },
   {
     "id": "1016",
@@ -137,7 +185,10 @@
     "title_en": "Dream – Telekinetic Witch",
     "category": "women",
     "file": "images/artwork/feminity/Dream_Telekinetic_Witch.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/feminity/Dream_Telekinetic_Witch.webp",
+    "w": 900,
+    "h": 1288
   },
   {
     "id": "1017",
@@ -146,7 +197,10 @@
     "category": "women",
     "file": "images/artwork/feminity/Sakura.jpeg",
     "year": 2024,
-    "sensitive": true
+    "sensitive": true,
+    "thumb": "images/thumbs/feminity/Sakura.webp",
+    "w": 892,
+    "h": 1278
   },
   {
     "id": "1018",
@@ -154,7 +208,10 @@
     "title_en": "Faye Valentine",
     "category": "fanart",
     "file": "images/artwork/fanart/Faye_Valentine.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/fanart/Faye_Valentine.webp",
+    "w": 900,
+    "h": 723
   },
   {
     "id": "1019",
@@ -162,7 +219,10 @@
     "title_en": "Ghibli",
     "category": "fanart",
     "file": "images/artwork/fanart/Ghibli_.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/fanart/Ghibli_.webp",
+    "w": 900,
+    "h": 628
   },
   {
     "id": "1020",
@@ -170,7 +230,10 @@
     "title_en": "LDR Doll",
     "category": "fanart",
     "file": "images/artwork/fanart/LDR_Doll.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/fanart/LDR_Doll.webp",
+    "w": 900,
+    "h": 1273
   },
   {
     "id": "1021",
@@ -178,7 +241,10 @@
     "title_en": "LDR Met Gala",
     "category": "fanart",
     "file": "images/artwork/fanart/LDR_Met_Gala.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/fanart/LDR_Met_Gala.webp",
+    "w": 900,
+    "h": 1023
   },
   {
     "id": "1022",
@@ -186,7 +252,10 @@
     "title_en": "Lana × Kill Bill",
     "category": "fanart",
     "file": "images/artwork/fanart/Lana_X_KillBill.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/fanart/Lana_X_KillBill.webp",
+    "w": 900,
+    "h": 1273
   },
   {
     "id": "1023",
@@ -194,7 +263,10 @@
     "title_en": "Heads in the Clouds",
     "category": "fanart",
     "file": "images/artwork/fanart/Heads_In_The_Clouds.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/fanart/Heads_In_The_Clouds.webp",
+    "w": 900,
+    "h": 1134
   },
   {
     "id": "1024",
@@ -203,7 +275,10 @@
     "category": "sketches",
     "file": "images/artwork/sketches/Ink_Women.jpg",
     "year": 2024,
-    "sensitive": true
+    "sensitive": true,
+    "thumb": "images/thumbs/sketches/Ink_Women.webp",
+    "w": 900,
+    "h": 1329
   },
   {
     "id": "1025",
@@ -211,7 +286,10 @@
     "title_en": "Two Figures",
     "category": "sketches",
     "file": "images/artwork/sketches/Two_Figures.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/sketches/Two_Figures.webp",
+    "w": 900,
+    "h": 714
   },
   {
     "id": "1026",
@@ -219,7 +297,10 @@
     "title_en": "Divided",
     "category": "sketches",
     "file": "images/artwork/sketches/Divided.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/sketches/Divided.webp",
+    "w": 900,
+    "h": 1023
   },
   {
     "id": "1027",
@@ -228,7 +309,10 @@
     "category": "sketches",
     "file": "images/artwork/sketches/1000_Doves.jpg",
     "year": 2024,
-    "sensitive": true
+    "sensitive": true,
+    "thumb": "images/thumbs/sketches/1000_Doves.webp",
+    "w": 900,
+    "h": 675
   },
   {
     "id": "1028",
@@ -236,7 +320,10 @@
     "title_en": "Sterntaler",
     "category": "other",
     "file": "images/artwork/other/Sterntaler.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/other/Sterntaler.webp",
+    "w": 900,
+    "h": 1200
   },
   {
     "id": "1029",
@@ -245,7 +332,10 @@
     "category": "other",
     "file": "images/artwork/other/Holi_X_Love.jpeg",
     "year": 2024,
-    "sensitive": true
+    "sensitive": true,
+    "thumb": "images/thumbs/other/Holi_X_Love.webp",
+    "w": 900,
+    "h": 1274
   },
   {
     "id": "1030",
@@ -253,7 +343,10 @@
     "title_en": "Valentine's Day",
     "category": "other",
     "file": "images/artwork/other/Valentines_Day.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/other/Valentines_Day.webp",
+    "w": 900,
+    "h": 1273
   },
   {
     "id": "1031",
@@ -261,7 +354,10 @@
     "title_en": "Cozy Times",
     "category": "other",
     "file": "images/artwork/other/Cozy_Times.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/other/Cozy_Times.webp",
+    "w": 900,
+    "h": 1273
   },
   {
     "id": "1032",
@@ -269,7 +365,10 @@
     "title_en": "Autumn",
     "category": "other",
     "file": "images/artwork/other/Autumn.jpg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/other/Autumn.webp",
+    "w": 900,
+    "h": 1165
   },
   {
     "id": "1033",
@@ -277,7 +376,10 @@
     "title_en": "Pisces",
     "category": "other",
     "file": "images/artwork/other/Pisces.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/other/Pisces.webp",
+    "w": 892,
+    "h": 1278
   },
   {
     "id": "1034",
@@ -285,7 +387,10 @@
     "title_en": "Year of the Tiger",
     "category": "other",
     "file": "images/artwork/other/Year_Of_The_Tiger.jpeg",
-    "year": 2024
+    "year": 2024,
+    "thumb": "images/thumbs/other/Year_Of_The_Tiger.webp",
+    "w": 900,
+    "h": 1165
   },
   {
     "id": "1796574646274",
@@ -293,7 +398,10 @@
     "title_en": "Longing",
     "category": "women",
     "file": "images/artwork/women/1796574646274_82237.jpg",
-    "year": 2026
+    "year": 2026,
+    "thumb": "images/thumbs/women/1796574646274_82237.webp",
+    "w": 900,
+    "h": 1273
   },
   {
     "id": "1796589395632",
@@ -301,7 +409,10 @@
     "title_en": "Potato",
     "category": "foodie",
     "file": "images/artwork/foodie/1796589395632_Kartoffel_.jpg",
-    "year": 2026
+    "year": 2026,
+    "thumb": "images/thumbs/foodie/1796589395632_Kartoffel_.webp",
+    "w": 900,
+    "h": 900
   },
   {
     "id": "1796589450299",
@@ -309,7 +420,10 @@
     "title_en": "Brelax",
     "category": "foodie",
     "file": "images/artwork/foodie/1796589450299_Brelax.jpg",
-    "year": 2026
+    "year": 2026,
+    "thumb": "images/thumbs/foodie/1796589450299_Brelax.webp",
+    "w": 900,
+    "h": 900
   },
   {
     "id": "1796591452010",
@@ -317,7 +431,10 @@
     "title_en": "Bockwurst",
     "category": "foodie",
     "file": "images/artwork/foodie/1796591452010_Bockwurst_2.jpg",
-    "year": 2026
+    "year": 2026,
+    "thumb": "images/thumbs/foodie/1796591452010_Bockwurst_2.webp",
+    "w": 900,
+    "h": 643
   },
   {
     "id": "1796591458204",
@@ -325,7 +442,10 @@
     "title_en": "Bratwurst",
     "category": "foodie",
     "file": "images/artwork/foodie/1796591458204_Bratwurst_2.jpg",
-    "year": 2026
+    "year": 2026,
+    "thumb": "images/thumbs/foodie/1796591458204_Bratwurst_2.webp",
+    "w": 900,
+    "h": 643
   },
   {
     "id": "1796591505373",
@@ -333,7 +453,10 @@
     "title_en": "Wiener-thon",
     "category": "foodie",
     "file": "images/artwork/foodie/1796591505373_Wiener_Thon_2.jpg",
-    "year": 2026
+    "year": 2026,
+    "thumb": "images/thumbs/foodie/1796591505373_Wiener_Thon_2.webp",
+    "w": 900,
+    "h": 643
   },
   {
     "id": "1796592270846",
@@ -342,7 +465,10 @@
     "category": "women",
     "file": "images/artwork/women/1796592270846_Kraken_.jpg",
     "year": 2026,
-    "sensitive": true
+    "sensitive": true,
+    "thumb": "images/thumbs/women/1796592270846_Kraken_.webp",
+    "w": 900,
+    "h": 1273
   },
   {
     "id": "1796593133683",
@@ -358,6 +484,9 @@
       "images/artwork/comics/1796593125257_ni5btr.jpg",
       "images/artwork/comics/1796593131029_7zjueg.jpg"
     ],
-    "year": 2026
+    "year": 2026,
+    "thumb": "images/thumbs/comics/1796593101430_9m0w51.webp",
+    "w": 900,
+    "h": 900
   }
 ]
