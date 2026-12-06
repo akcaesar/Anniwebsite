@@ -43,12 +43,10 @@ document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
 // ── Gallery filter ────────────────────────────────────────────────────────────
 const catDescriptions = {
-  'comics':        ['Kleine Geschichten über große Gefühle.', 'Small stories about big feelings.'],
   'mental-health': ['Persönliche Auseinandersetzung mit Mental Health — zwischen Verarbeitung, Akzeptanz und der leisen Hoffnung.', 'A personal look at mental health — between processing, acceptance and quiet hope.'],
   'women':         ['Was bedeutet es, eine Frau zu sein? Diese Serie erkundet Weiblichkeit in all ihren Facetten — lieblich, stark, sinnlich, magisch.', 'What does it mean to be a woman? This series explores femininity in all its facets — lovely, strong, sensual, magical.'],
   'fanart':        ['Eine Hommage an die Welten, Charaktere und Geschichten, die mich als Künstlerin geformt haben.', 'A tribute to the worlds, characters and stories that shaped me as an artist.'],
-  'sketches':      ['Rohe Ideen, festgehalten bevor sie verschwinden. Für mich genauso vollständig wie jedes andere Werk.', 'Raw ideas, captured before they disappear. To me, as complete as any other work.'],
-  'foodie':        ['Essen mit Persönlichkeit und schlechten Wortwitzen.', 'Food with personality and bad puns.']
+  'sketches':      ['Rohe Ideen, festgehalten bevor sie verschwinden. Für mich genauso vollständig wie jedes andere Werk.', 'Raw ideas, captured before they disappear. To me, as complete as any other work.']
 };
 
 function showCatDesc() {
