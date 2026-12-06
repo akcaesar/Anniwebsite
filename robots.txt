@@ -1,5 +1,14 @@
-# Search engines and AI search may show this site
+# Search engines may show the website, but not the images (icon = small logo in search results)
 User-agent: *
+Allow: /
+Disallow: /images/
+Allow: /images/icon.png
+
+# Link previews when someone shares anniya.de
+User-agent: facebookexternalhit
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: WhatsApp
 Allow: /
 
 # Artwork may not be used to train AI models
