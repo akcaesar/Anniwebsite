@@ -318,5 +318,13 @@
     "category": "foodie",
     "file": "images/artwork/foodie/1796591458204_Bratwurst_2.jpg",
     "year": 2026
+  },
+  {
+    "id": "1796591505373",
+    "title_de": "Wiener-thon",
+    "title_en": "Wiener-thon",
+    "category": "foodie",
+    "file": "images/artwork/foodie/1796591505373_Wiener_Thon_2.jpg",
+    "year": 2026
   }
 ]
