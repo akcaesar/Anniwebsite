@@ -132,7 +132,8 @@
     "thumb": "images/thumbs/feminity/Talking_on_the_phone_.webp",
     "w": 900,
     "h": 1274,
-    "alt": "Frau mit langem rotem Zopf und weiter Hose läuft und hält ein Handy vors Gesicht"
+    "alt": "Frau mit langem rotem Zopf und weiter Hose läuft und hält ein Handy vors Gesicht",
+    "fullName": true
   },
   {
     "id": "1011",
@@ -156,7 +157,8 @@
     "thumb": "images/thumbs/feminity/Stripes_X_A_Lady.webp",
     "w": 900,
     "h": 1165,
-    "alt": "Modeillustration: Frau mit großem schwarzem Hut und gestreiftem Oberteil vor Rot"
+    "alt": "Modeillustration: Frau mit großem schwarzem Hut und gestreiftem Oberteil vor Rot",
+    "fullName": true
   },
   {
     "id": "1013",
@@ -180,7 +182,8 @@
     "thumb": "images/thumbs/feminity/Woman_with_the_hat.webp",
     "w": 900,
     "h": 1274,
-    "alt": "Frauengesicht mit Hut aus bunten Linien auf Schwarz"
+    "alt": "Frauengesicht mit Hut aus bunten Linien auf Schwarz",
+    "fullName": true
   },
   {
     "id": "1015",
@@ -352,7 +355,8 @@
     "thumb": "images/thumbs/other/Sterntaler.webp",
     "w": 900,
     "h": 1200,
-    "alt": "Märchenillustration Sterntaler: Mädchen greift auf einem Hügel nach einem Stern"
+    "alt": "Märchenillustration Sterntaler: Mädchen greift auf einem Hügel nach einem Stern",
+    "fullName": true
   },
   {
     "id": "1029",
@@ -377,7 +381,8 @@
     "thumb": "images/thumbs/other/Valentines_Day.webp",
     "w": 900,
     "h": 1273,
-    "alt": "Bär und graues Tier mit großen Ohren umarmen sich unter einem leuchtenden Herz am Sternenhimmel"
+    "alt": "Bär und graues Tier mit großen Ohren umarmen sich unter einem leuchtenden Herz am Sternenhimmel",
+    "fullName": true
   },
   {
     "id": "1031",
@@ -389,7 +394,8 @@
     "thumb": "images/thumbs/other/Cozy_Times.webp",
     "w": 900,
     "h": 1273,
-    "alt": "Frau im roten Pullover trinkt aus einer Tasse, umrahmt von Weihnachtsdeko"
+    "alt": "Frau im roten Pullover trinkt aus einer Tasse, umrahmt von Weihnachtsdeko",
+    "fullName": true
   },
   {
     "id": "1032",
@@ -401,7 +407,8 @@
     "thumb": "images/thumbs/other/Autumn.webp",
     "w": 900,
     "h": 1165,
-    "alt": "Herbstillustration: kleine Hexe mit Kürbis, schwarzer Katze und Geistern im Wald"
+    "alt": "Herbstillustration: kleine Hexe mit Kürbis, schwarzer Katze und Geistern im Wald",
+    "fullName": true
   },
   {
     "id": "1033",
@@ -425,7 +432,8 @@
     "thumb": "images/thumbs/other/Year_Of_The_Tiger.webp",
     "w": 900,
     "h": 1165,
-    "alt": "Brüllender Tiger über einer Frau mit langen schwarzen Haaren, Schrift „Year of the Tiger“"
+    "alt": "Brüllender Tiger über einer Frau mit langen schwarzen Haaren, Schrift „Year of the Tiger“",
+    "fullName": true
   },
   {
     "id": "1796574646274",
@@ -437,7 +445,8 @@
     "thumb": "images/thumbs/women/1796574646274_82237.webp",
     "w": 900,
     "h": 1273,
-    "alt": "Frau malt am Meer den Sonnenuntergang auf eine Leinwand"
+    "alt": "Frau malt am Meer den Sonnenuntergang auf eine Leinwand",
+    "fullName": true
   },
   {
     "id": "1796589395632",
@@ -449,7 +458,8 @@
     "thumb": "images/thumbs/foodie/1796589395632_Kartoffel_.webp",
     "w": 900,
     "h": 900,
-    "alt": "Lustige Kartoffel überlegt, ob sie heute Kloß, Pommes oder Chips ist"
+    "alt": "Lustige Kartoffel überlegt, ob sie heute Kloß, Pommes oder Chips ist",
+    "fullName": true
   },
   {
     "id": "1796589450299",
@@ -461,7 +471,8 @@
     "thumb": "images/thumbs/foodie/1796589450299_Brelax.webp",
     "w": 900,
     "h": 900,
-    "alt": "Lustige Illustration einer meditierenden Brezel mit dem Schriftzug „Brelax“"
+    "alt": "Lustige Illustration einer meditierenden Brezel mit dem Schriftzug „Brelax“",
+    "fullName": true
   },
   {
     "id": "1796591452010",
@@ -473,7 +484,8 @@
     "thumb": "images/thumbs/foodie/1796591452010_Bockwurst_2.webp",
     "w": 900,
     "h": 643,
-    "alt": "Lustige Bockwurst liegt im Sessel vor dem Fernseher, Schriftzug „kein Bockwurst“"
+    "alt": "Lustige Bockwurst liegt im Sessel vor dem Fernseher, Schriftzug „kein Bockwurst“",
+    "fullName": true
   },
   {
     "id": "1796591458204",
@@ -485,7 +497,8 @@
     "thumb": "images/thumbs/foodie/1796591458204_Bratwurst_2.webp",
     "w": 900,
     "h": 643,
-    "alt": "Lustige Bratwurst mit Sonnenbrille im Liegestuhl am Strand"
+    "alt": "Lustige Bratwurst mit Sonnenbrille im Liegestuhl am Strand",
+    "fullName": true
   },
   {
     "id": "1796591505373",
@@ -497,7 +510,8 @@
     "thumb": "images/thumbs/foodie/1796591505373_Wiener_Thon_2.webp",
     "w": 900,
     "h": 643,
-    "alt": "Lustiges Wiener Würstchen joggt auf der Straße, Schriftzug „Wiener-thon“"
+    "alt": "Lustiges Wiener Würstchen joggt auf der Straße, Schriftzug „Wiener-thon“",
+    "fullName": true
   },
   {
     "id": "1796592270846",
