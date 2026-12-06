@@ -343,5 +343,21 @@
     "file": "images/artwork/women/1796592270846_Kraken_.jpg",
     "year": 2026,
     "sensitive": true
+  },
+  {
+    "id": "1796593133683",
+    "title_de": "Türen",
+    "title_en": "Doors",
+    "category": "comics",
+    "file": "images/artwork/comics/1796593101430_9m0w51.jpg",
+    "pages": [
+      "images/artwork/comics/1796593101430_9m0w51.jpg",
+      "images/artwork/comics/1796593109448_028il8.jpg",
+      "images/artwork/comics/1796593115328_ojophq.jpg",
+      "images/artwork/comics/1796593120436_z4hvf2.jpg",
+      "images/artwork/comics/1796593125257_ni5btr.jpg",
+      "images/artwork/comics/1796593131029_7zjueg.jpg"
+    ],
+    "year": 2026
   }
 ]
