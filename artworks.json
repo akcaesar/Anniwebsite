@@ -334,5 +334,14 @@
     "category": "foodie",
     "file": "images/artwork/foodie/1796591505373_Wiener_Thon_2.jpg",
     "year": 2026
+  },
+  {
+    "id": "1796592270846",
+    "title_de": "Kraken",
+    "title_en": "Kraken",
+    "category": "women",
+    "file": "images/artwork/women/1796592270846_Kraken_.jpg",
+    "year": 2026,
+    "sensitive": true
   }
 ]
