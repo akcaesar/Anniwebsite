@@ -302,5 +302,21 @@
     "category": "foodie",
     "file": "images/artwork/foodie/1796589450299_Brelax.jpg",
     "year": 2026
+  },
+  {
+    "id": "1796591452010",
+    "title_de": "Bockwurst",
+    "title_en": "Bockwurst",
+    "category": "foodie",
+    "file": "images/artwork/foodie/1796591452010_Bockwurst_2.jpg",
+    "year": 2026
+  },
+  {
+    "id": "1796591458204",
+    "title_de": "Bratwurst",
+    "title_en": "Bratwurst",
+    "category": "foodie",
+    "file": "images/artwork/foodie/1796591458204_Bratwurst_2.jpg",
+    "year": 2026
   }
 ]
