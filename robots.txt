@@ -1,3 +1,15 @@
+# Search engines and AI search may show this site
 User-agent: *
 Allow: /
+
+# Artwork may not be used to train AI models
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+Disallow: /
+
 Sitemap: https://anniya.de/sitemap.xml

@@ -9,7 +9,8 @@
     "sensitive": true,
     "thumb": "images/thumbs/mental-health/Growth.webp",
     "w": 900,
-    "h": 952
+    "h": 952,
+    "alt": "Frau mit brennenden Haaren und Blütenblättern auf der Haut steht im Wasser"
   },
   {
     "id": "1001",
@@ -20,7 +21,8 @@
     "year": 2024,
     "thumb": "images/thumbs/mental-health/Freedom_Independence.webp",
     "w": 900,
-    "h": 1187
+    "h": 1187,
+    "alt": "Frau in leuchtenden Pinselstrichen, aus ihrem Arm wachsen Federn"
   },
   {
     "id": "1002",
@@ -31,7 +33,8 @@
     "year": 2024,
     "thumb": "images/thumbs/mental-health/Unbenanntes_Projekt.webp",
     "w": 900,
-    "h": 628
+    "h": 628,
+    "alt": "Frau mit langen blauen Haaren im Profil, aus Wasser und Licht"
   },
   {
     "id": "1003",
@@ -43,7 +46,8 @@
     "sensitive": true,
     "thumb": "images/thumbs/mental-health/Innerer_Kritiker.webp",
     "w": 900,
-    "h": 1165
+    "h": 1165,
+    "alt": "Frau vor einem Spiegel, ihr dunkles Spiegelbild beschimpft sie"
   },
   {
     "id": "1004",
@@ -54,7 +58,8 @@
     "year": 2024,
     "thumb": "images/thumbs/mental-health/Inneres_Kind.webp",
     "w": 900,
-    "h": 1288
+    "h": 1288,
+    "alt": "Zwei weinende Frauen halten sich, umgeben von Wünschen wie „Ich will geliebt werden“"
   },
   {
     "id": "1005",
@@ -65,7 +70,8 @@
     "year": 2024,
     "thumb": "images/thumbs/mental-health/Highway.webp",
     "w": 900,
-    "h": 1029
+    "h": 1029,
+    "alt": "Frau von hinten, ihr Körper wird zur Straße"
   },
   {
     "id": "1006",
@@ -76,7 +82,8 @@
     "year": 2024,
     "thumb": "images/thumbs/mental-health/Suffocate_Me.webp",
     "w": 900,
-    "h": 1094
+    "h": 1094,
+    "alt": "Weinendes Gesicht mit langen Haaren, darunter steht ein kleines Mädchen im Licht"
   },
   {
     "id": "1007",
@@ -87,7 +94,8 @@
     "year": 2024,
     "thumb": "images/thumbs/feminity/Woman.webp",
     "w": 900,
-    "h": 692
+    "h": 692,
+    "alt": "Rauchende Frau im Profil mit bunten, wellenförmigen Haaren"
   },
   {
     "id": "1008",
@@ -99,7 +107,8 @@
     "sensitive": true,
     "thumb": "images/thumbs/feminity/Flowergirl.webp",
     "w": 892,
-    "h": 1278
+    "h": 1278,
+    "alt": "Linienzeichnung einer Frau mit Blumen im Gesicht auf Schwarz"
   },
   {
     "id": "1009",
@@ -110,7 +119,8 @@
     "year": 2024,
     "thumb": "images/thumbs/feminity/Greek_woman_.webp",
     "w": 900,
-    "h": 1274
+    "h": 1274,
+    "alt": "Sitzende Frau mit langen blauen Haaren umarmt ihre Knie"
   },
   {
     "id": "1010",
@@ -121,7 +131,8 @@
     "year": 2024,
     "thumb": "images/thumbs/feminity/Talking_on_the_phone_.webp",
     "w": 900,
-    "h": 1274
+    "h": 1274,
+    "alt": "Frau mit langem rotem Zopf und weiter Hose läuft und hält ein Handy vors Gesicht"
   },
   {
     "id": "1011",
@@ -132,7 +143,8 @@
     "year": 2024,
     "thumb": "images/thumbs/feminity/The_Widow.webp",
     "w": 900,
-    "h": 1274
+    "h": 1274,
+    "alt": "Frau in schwarzem Federkleid, von einem Pfeil getroffen"
   },
   {
     "id": "1012",
@@ -143,7 +155,8 @@
     "year": 2024,
     "thumb": "images/thumbs/feminity/Stripes_X_A_Lady.webp",
     "w": 900,
-    "h": 1165
+    "h": 1165,
+    "alt": "Modeillustration: Frau mit großem schwarzem Hut und gestreiftem Oberteil vor Rot"
   },
   {
     "id": "1013",
@@ -154,7 +167,8 @@
     "year": 2024,
     "thumb": "images/thumbs/feminity/Woman_in_the_shadows.webp",
     "w": 900,
-    "h": 1274
+    "h": 1274,
+    "alt": "Linienzeichnung einer sitzenden Frau auf Schwarz"
   },
   {
     "id": "1014",
@@ -165,7 +179,8 @@
     "year": 2024,
     "thumb": "images/thumbs/feminity/Woman_with_the_hat.webp",
     "w": 900,
-    "h": 1274
+    "h": 1274,
+    "alt": "Frauengesicht mit Hut aus bunten Linien auf Schwarz"
   },
   {
     "id": "1015",
@@ -177,7 +192,8 @@
     "sensitive": true,
     "thumb": "images/thumbs/feminity/Life_Tree.webp",
     "w": 900,
-    "h": 1288
+    "h": 1288,
+    "alt": "Frau wächst aus einem blühenden Baum"
   },
   {
     "id": "1016",
@@ -188,7 +204,8 @@
     "year": 2024,
     "thumb": "images/thumbs/feminity/Dream_Telekinetic_Witch.webp",
     "w": 900,
-    "h": 1288
+    "h": 1288,
+    "alt": "Schwebende Hexe mit leuchtenden Händen"
   },
   {
     "id": "1017",
@@ -200,7 +217,8 @@
     "sensitive": true,
     "thumb": "images/thumbs/feminity/Sakura.webp",
     "w": 892,
-    "h": 1278
+    "h": 1278,
+    "alt": "Frau mit geschlossenen Augen und rosa Blüten im Gras"
   },
   {
     "id": "1018",
@@ -211,7 +229,8 @@
     "year": 2024,
     "thumb": "images/thumbs/fanart/Faye_Valentine.webp",
     "w": 900,
-    "h": 723
+    "h": 723,
+    "alt": "Fanart von Faye Valentine aus Cowboy Bebop mit Zigarette"
   },
   {
     "id": "1019",
@@ -222,7 +241,8 @@
     "year": 2024,
     "thumb": "images/thumbs/fanart/Ghibli_.webp",
     "w": 900,
-    "h": 628
+    "h": 628,
+    "alt": "Zwei Fanart-Bilder: Prinzessin Mononoke mit weißem Wolf und Frau im Kimono unter Kirschblüten"
   },
   {
     "id": "1020",
@@ -233,7 +253,8 @@
     "year": 2024,
     "thumb": "images/thumbs/fanart/LDR_Doll.webp",
     "w": 900,
-    "h": 1273
+    "h": 1273,
+    "alt": "Fanart von Lana Del Rey als Puppe im rosa Kleid vor Dunkelrot"
   },
   {
     "id": "1021",
@@ -244,7 +265,8 @@
     "year": 2024,
     "thumb": "images/thumbs/fanart/LDR_Met_Gala.webp",
     "w": 900,
-    "h": 1023
+    "h": 1023,
+    "alt": "Fanart-Porträt von Lana Del Rey im Met-Gala-Look mit Zweigen"
   },
   {
     "id": "1022",
@@ -255,7 +277,8 @@
     "year": 2024,
     "thumb": "images/thumbs/fanart/Lana_X_KillBill.webp",
     "w": 900,
-    "h": 1273
+    "h": 1273,
+    "alt": "Fanart: Lana Del Rey mit Herz-Augenklappe im Stil von Kill Bill"
   },
   {
     "id": "1023",
@@ -266,7 +289,8 @@
     "year": 2024,
     "thumb": "images/thumbs/fanart/Heads_In_The_Clouds.webp",
     "w": 900,
-    "h": 1134
+    "h": 1134,
+    "alt": "Zwei Figuren liegen auf Wolken am Himmel"
   },
   {
     "id": "1024",
@@ -278,7 +302,8 @@
     "sensitive": true,
     "thumb": "images/thumbs/sketches/Ink_Women.webp",
     "w": 900,
-    "h": 1329
+    "h": 1329,
+    "alt": "Tuschezeichnung von drei Frauen, verbunden durch lange schwarze Haare"
   },
   {
     "id": "1025",
@@ -289,7 +314,8 @@
     "year": 2024,
     "thumb": "images/thumbs/sketches/Two_Figures.webp",
     "w": 900,
-    "h": 714
+    "h": 714,
+    "alt": "Bleistiftskizze von zwei Frauen, die sich aneinanderlehnen"
   },
   {
     "id": "1026",
@@ -300,7 +326,8 @@
     "year": 2024,
     "thumb": "images/thumbs/sketches/Divided.webp",
     "w": 900,
-    "h": 1023
+    "h": 1023,
+    "alt": "Tuschezeichnung: Gesicht mit zwei verschiedenen Augen, vor dem Mund zwei schwarze Figuren"
   },
   {
     "id": "1027",
@@ -312,7 +339,8 @@
     "sensitive": true,
     "thumb": "images/thumbs/sketches/1000_Doves.webp",
     "w": 900,
-    "h": 675
+    "h": 675,
+    "alt": "Zeichnung einer geflügelten Frau, inspiriert vom Song 1000 Doves von Lady Gaga"
   },
   {
     "id": "1028",
@@ -323,7 +351,8 @@
     "year": 2024,
     "thumb": "images/thumbs/other/Sterntaler.webp",
     "w": 900,
-    "h": 1200
+    "h": 1200,
+    "alt": "Märchenillustration Sterntaler: Mädchen greift auf einem Hügel nach einem Stern"
   },
   {
     "id": "1029",
@@ -335,7 +364,8 @@
     "sensitive": true,
     "thumb": "images/thumbs/other/Holi_X_Love.webp",
     "w": 900,
-    "h": 1274
+    "h": 1274,
+    "alt": "Umschlungenes Paar in einem Wirbel aus Holi-Farben"
   },
   {
     "id": "1030",
@@ -346,7 +376,8 @@
     "year": 2024,
     "thumb": "images/thumbs/other/Valentines_Day.webp",
     "w": 900,
-    "h": 1273
+    "h": 1273,
+    "alt": "Elefant und Bär umarmen sich unter einem leuchtenden Herz am Sternenhimmel"
   },
   {
     "id": "1031",
@@ -357,7 +388,8 @@
     "year": 2024,
     "thumb": "images/thumbs/other/Cozy_Times.webp",
     "w": 900,
-    "h": 1273
+    "h": 1273,
+    "alt": "Frau im roten Pullover trinkt aus einer Tasse, umrahmt von Weihnachtsdeko"
   },
   {
     "id": "1032",
@@ -368,7 +400,8 @@
     "year": 2024,
     "thumb": "images/thumbs/other/Autumn.webp",
     "w": 900,
-    "h": 1165
+    "h": 1165,
+    "alt": "Herbstillustration: kleine Hexe mit Kürbis, schwarzer Katze und Geistern im Wald"
   },
   {
     "id": "1033",
@@ -379,7 +412,8 @@
     "year": 2024,
     "thumb": "images/thumbs/other/Pisces.webp",
     "w": 892,
-    "h": 1278
+    "h": 1278,
+    "alt": "Sternzeichen Fische als Frau mit zwei blauen Fischen"
   },
   {
     "id": "1034",
@@ -390,7 +424,8 @@
     "year": 2024,
     "thumb": "images/thumbs/other/Year_Of_The_Tiger.webp",
     "w": 900,
-    "h": 1165
+    "h": 1165,
+    "alt": "Brüllender Tiger über einer Frau mit langen schwarzen Haaren, Schrift „Year of the Tiger“"
   },
   {
     "id": "1796574646274",
@@ -401,7 +436,8 @@
     "year": 2026,
     "thumb": "images/thumbs/women/1796574646274_82237.webp",
     "w": 900,
-    "h": 1273
+    "h": 1273,
+    "alt": "Frau malt am Meer den Sonnenuntergang auf eine Leinwand"
   },
   {
     "id": "1796589395632",
@@ -412,7 +448,8 @@
     "year": 2026,
     "thumb": "images/thumbs/foodie/1796589395632_Kartoffel_.webp",
     "w": 900,
-    "h": 900
+    "h": 900,
+    "alt": "Lustige Kartoffel überlegt, ob sie heute Kloß, Pommes oder Chips ist"
   },
   {
     "id": "1796589450299",
@@ -423,7 +460,8 @@
     "year": 2026,
     "thumb": "images/thumbs/foodie/1796589450299_Brelax.webp",
     "w": 900,
-    "h": 900
+    "h": 900,
+    "alt": "Lustige Illustration einer meditierenden Brezel mit dem Schriftzug „Brelax“"
   },
   {
     "id": "1796591452010",
@@ -434,7 +472,8 @@
     "year": 2026,
     "thumb": "images/thumbs/foodie/1796591452010_Bockwurst_2.webp",
     "w": 900,
-    "h": 643
+    "h": 643,
+    "alt": "Lustige Bockwurst liegt im Sessel vor dem Fernseher, Schriftzug „kein Bockwurst“"
   },
   {
     "id": "1796591458204",
@@ -445,7 +484,8 @@
     "year": 2026,
     "thumb": "images/thumbs/foodie/1796591458204_Bratwurst_2.webp",
     "w": 900,
-    "h": 643
+    "h": 643,
+    "alt": "Lustige Bratwurst mit Sonnenbrille im Liegestuhl am Strand"
   },
   {
     "id": "1796591505373",
@@ -456,7 +496,8 @@
     "year": 2026,
     "thumb": "images/thumbs/foodie/1796591505373_Wiener_Thon_2.webp",
     "w": 900,
-    "h": 643
+    "h": 643,
+    "alt": "Lustiges Wiener Würstchen joggt auf der Straße, Schriftzug „Wiener-thon“"
   },
   {
     "id": "1796592270846",
@@ -468,7 +509,8 @@
     "sensitive": true,
     "thumb": "images/thumbs/women/1796592270846_Kraken_.webp",
     "w": 900,
-    "h": 1273
+    "h": 1273,
+    "alt": "Horror-Illustration: rothaarige Frau mit blutigen Händen und Krakenarmen"
   },
   {
     "id": "1796593133683",
@@ -487,6 +529,7 @@
     "year": 2026,
     "thumb": "images/thumbs/comics/1796593101430_9m0w51.webp",
     "w": 900,
-    "h": 900
+    "h": 900,
+    "alt": "Comic Türen, Seite 1: Frau kauert im hohen dunklen Gras"
   }
 ]
