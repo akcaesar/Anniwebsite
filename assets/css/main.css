@@ -90,6 +90,7 @@ section { padding: 96px 56px; }
 .m-text h3 span { font: inherit; letter-spacing: inherit; text-transform: none; color: inherit; }
 /* Image descriptions are for search engines and screen readers only */
 .m-item img, #lb-img { color: transparent; }
+img { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
 .m-item.hide { display: none; }
 
 /* Comics: title and page count are always visible on the cover */

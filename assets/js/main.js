@@ -235,6 +235,11 @@ function openFromLink() {
 openFromLink();
 window.addEventListener('hashchange', openFromLink);
 
+// ── No long-press / right-click / drag saving of images ─
+['contextmenu', 'dragstart'].forEach(type => document.addEventListener(type, e => {
+  if (e.target.closest('.m-item, #lb, #cr, .about-flip-card')) e.preventDefault();
+}));
+
 // ── Contact form ──────────────────────────────────────────────────────────────
 function handleFormSubmit(e) {
   e.preventDefault();
