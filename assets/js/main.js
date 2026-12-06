@@ -61,7 +61,8 @@ document.querySelectorAll('.fBtn').forEach(btn => {
     const descEl  = document.getElementById('cat-desc-text');
 
     items.forEach(item => {
-      const show = filter === 'all' || item.dataset.cat === filter;
+      // Comics only show in their own category
+      const show = filter === 'all' ? item.dataset.cat !== 'comics' : item.dataset.cat === filter;
       item.classList.toggle('hide', !show);
     });
 
@@ -118,6 +119,7 @@ function closeLightbox() {
 document.querySelectorAll('.m-item').forEach((item, idx) => {
   item.addEventListener('click', () => {
     if (isBlurred(item)) { item.classList.add('revealed'); return; }
+    if (item.dataset.pages) { openComic(item); return; }
     const visibleItems = Array.from(document.querySelectorAll('.m-item:not(.hide)'));
     const visibleIndex = visibleItems.indexOf(item);
     openLightbox(visibleIndex);
@@ -138,6 +140,68 @@ document.addEventListener('keydown', e => {
 });
 
 lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
+
+// ── Comic reader ──────────────────────────────────────────────────────────────
+const cr = document.createElement('div');
+cr.id = 'cr';
+cr.setAttribute('role', 'dialog');
+cr.setAttribute('aria-modal', 'true');
+cr.setAttribute('aria-labelledby', 'cr-title');
+cr.innerHTML = '<div id="cr-bar"><span id="cr-title"></span><span id="cr-count" aria-live="polite"></span><button id="cr-close" aria-label="Schließen / Close">✕</button></div><div id="cr-pages"></div>';
+document.body.appendChild(cr);
+const crPages = cr.querySelector('#cr-pages');
+let crPage = 0;
+
+function showComicCount() {
+  cr.querySelector('#cr-count').textContent = `${crPage + 1} / ${crPages.children.length}`;
+}
+
+function openComic(item) {
+  const en    = document.body.classList.contains('lang-en');
+  const title = en ? item.dataset.titleEn : item.dataset.titleDe;
+  cr.querySelector('#cr-title').textContent = title;
+  crPages.replaceChildren(...item.dataset.pages.split('|').map((src, i) => {
+    const img = document.createElement('img');
+    img.loading = i < 2 ? 'eager' : 'lazy';
+    img.alt = `${title} – ${i + 1}`;
+    img.src = src;
+    return img;
+  }));
+  cr.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  crPages.scrollLeft = 0;
+  crPage = 0;
+  showComicCount();
+  cr.querySelector('#cr-close').focus();
+}
+
+function closeComic() {
+  cr.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function turnPage(step) {
+  crPage = Math.max(0, Math.min(crPages.children.length - 1, crPage + step));
+  crPages.scrollTo({ left: crPage * crPages.clientWidth, behavior: 'smooth' });
+  showComicCount();
+}
+
+// Follow swipes (once scrolling has settled)
+let crTimer;
+crPages.addEventListener('scroll', () => {
+  clearTimeout(crTimer);
+  crTimer = setTimeout(() => { crPage = Math.round(crPages.scrollLeft / (crPages.clientWidth || 1)); showComicCount(); }, 80);
+});
+// Keep the same page when the phone is rotated
+window.addEventListener('resize', () => { if (cr.classList.contains('open')) { clearTimeout(crTimer); crPages.scrollLeft = crPage * crPages.clientWidth; } });
+// Click right half = next page, left half = previous page
+crPages.addEventListener('click', e => turnPage(e.clientX > window.innerWidth / 2 ? 1 : -1));
+cr.querySelector('#cr-close').addEventListener('click', closeComic);
+document.addEventListener('keydown', e => {
+  if (!cr.classList.contains('open')) return;
+  if (e.key === 'Escape') closeComic();
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); turnPage(e.key === 'ArrowRight' ? 1 : -1); }
+});
 
 // ── Contact form ──────────────────────────────────────────────────────────────
 function handleFormSubmit(e) {

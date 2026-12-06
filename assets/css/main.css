@@ -78,6 +78,20 @@ section { padding: 96px 56px; }
 .m-text span { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: rgba(200,180,238,.65); }
 .m-item.hide { display: none; }
 
+/* Comics: title and page count are always visible on the cover */
+#gallery .m-item[data-pages] .m-overlay { opacity: 1; }
+
+/* Comic reader: swipe, click or keyboard to turn pages */
+#cr { display: none; position: fixed; inset: 0; z-index: 9000; background: rgba(10,6,20,.95); backdrop-filter: blur(20px); flex-direction: column; }
+#cr.open { display: flex; }
+#cr-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 20px; }
+#cr-title { flex: 1; min-width: 0; font-family: 'Caveat', cursive; font-size: 24px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#cr-count { font-size: 14px; color: var(--lav-light); }
+#cr-close { width: 44px; height: 44px; font-size: 22px; color: var(--lav-light); background: none; border: none; cursor: none; }
+#cr-pages { flex: 1; min-height: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior: contain; }
+#cr-pages::-webkit-scrollbar { display: none; }
+#cr-pages img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: center; scroll-snap-stop: always; }
+
 /* Sensitive artworks: blurred until clicked */
 .m-item[data-sensitive]:not(.revealed) img { filter: blur(32px); transform: scale(1.15); }
 .m-warn { position: absolute; inset: 0; z-index: 1; width: 100%; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 16px; text-align: center; background: rgba(18,10,32,.45); border: none; color: #fff; font-family: 'DM Sans', sans-serif; font-size: 13px; cursor: none; }
