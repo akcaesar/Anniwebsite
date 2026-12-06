@@ -5,7 +5,8 @@
     "title_en": "Growth",
     "category": "mental-health",
     "file": "images/artwork/mental-health/Growth.jpeg",
-    "year": 2024
+    "year": 2024,
+    "sensitive": true
   },
   {
     "id": "1001",
@@ -29,7 +30,8 @@
     "title_en": "Inner Critic",
     "category": "mental-health",
     "file": "images/artwork/mental-health/Innerer_Kritiker.jpg",
-    "year": 2024
+    "year": 2024,
+    "sensitive": true
   },
   {
     "id": "1004",
@@ -69,7 +71,8 @@
     "title_en": "Flower Girl",
     "category": "women",
     "file": "images/artwork/feminity/Flowergirl.jpeg",
-    "year": 2024
+    "year": 2024,
+    "sensitive": true
   },
   {
     "id": "1009",
@@ -125,7 +128,8 @@
     "title_en": "Life Tree",
     "category": "women",
     "file": "images/artwork/feminity/Life_Tree.jpg",
-    "year": 2024
+    "year": 2024,
+    "sensitive": true
   },
   {
     "id": "1016",
@@ -141,7 +145,8 @@
     "title_en": "Sakura",
     "category": "women",
     "file": "images/artwork/feminity/Sakura.jpeg",
-    "year": 2024
+    "year": 2024,
+    "sensitive": true
   },
   {
     "id": "1018",
@@ -197,7 +202,8 @@
     "title_en": "Ink Women",
     "category": "sketches",
     "file": "images/artwork/sketches/Ink_Women.jpg",
-    "year": 2024
+    "year": 2024,
+    "sensitive": true
   },
   {
     "id": "1025",
@@ -221,7 +227,8 @@
     "title_en": "1000 Doves",
     "category": "sketches",
     "file": "images/artwork/sketches/1000_Doves.jpg",
-    "year": 2024
+    "year": 2024,
+    "sensitive": true
   },
   {
     "id": "1028",
@@ -237,7 +244,8 @@
     "title_en": "Holi × Love",
     "category": "other",
     "file": "images/artwork/other/Holi_X_Love.jpeg",
-    "year": 2024
+    "year": 2024,
+    "sensitive": true
   },
   {
     "id": "1030",
