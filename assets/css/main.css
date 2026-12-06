@@ -88,6 +88,8 @@ section { padding: 96px 56px; }
 .m-text h3 { font-family: 'Caveat', cursive; font-size: 20px; font-weight: 600; color: #fff; margin-bottom: 2px; }
 .m-text span { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: rgba(200,180,238,.65); }
 .m-text h3 span { font: inherit; letter-spacing: inherit; text-transform: none; color: inherit; }
+/* Image descriptions are for search engines and screen readers only */
+.m-item img, #lb-img { color: transparent; }
 .m-item.hide { display: none; }
 
 /* Comics: title and page count are always visible on the cover */
