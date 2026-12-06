@@ -91,6 +91,11 @@ function openLightbox(index) {
   document.body.style.overflow = 'hidden';
 }
 
+// Sensitive artworks stay blurred until the visitor clicks them (again after a reload)
+function isBlurred(item) {
+  return 'sensitive' in item.dataset && !item.classList.contains('revealed');
+}
+
 function showLightboxItem() {
   const item = currentItems[currentIndex];
   if (!item) return;
@@ -98,6 +103,7 @@ function showLightboxItem() {
   const lang   = document.body.classList.contains('lang-en') ? 'en' : 'de';
   const title  = item.dataset[`titleDe`] || item.dataset['titleEn'] || '';
   const series = item.dataset[`seriesDe`] || item.dataset['seriesEn'] || '';
+  lb.classList.toggle('blurred', isBlurred(item));
   lbImg.src        = img.src;
   lbImg.alt        = img.alt;
   lbTitle.textContent  = lang === 'en' ? (item.dataset['titleEn'] || title) : title;
@@ -111,6 +117,7 @@ function closeLightbox() {
 
 document.querySelectorAll('.m-item').forEach((item, idx) => {
   item.addEventListener('click', () => {
+    if (isBlurred(item)) { item.classList.add('revealed'); return; }
     const visibleItems = Array.from(document.querySelectorAll('.m-item:not(.hide)'));
     const visibleIndex = visibleItems.indexOf(item);
     openLightbox(visibleIndex);
@@ -118,6 +125,8 @@ document.querySelectorAll('.m-item').forEach((item, idx) => {
 });
 
 if (lbClose) lbClose.addEventListener('click', closeLightbox);
+const lbWarn = document.getElementById('lb-warn');
+if (lbWarn) lbWarn.addEventListener('click', () => { currentItems[currentIndex].classList.add('revealed'); showLightboxItem(); });
 if (lbPrev)  lbPrev.addEventListener('click', () => { currentIndex = (currentIndex - 1 + currentItems.length) % currentItems.length; showLightboxItem(); });
 if (lbNext)  lbNext.addEventListener('click', () => { currentIndex = (currentIndex + 1) % currentItems.length; showLightboxItem(); });
 
